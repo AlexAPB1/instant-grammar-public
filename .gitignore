@@ -1,0 +1,61 @@
+# Build and Distribution
+build/
+dist/
+installer_output/
+InstantGrammar_Distribution/
+*.exe
+*.msi
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Logs
+*.log
+instant_grammar.log
+
+# Configuration files with sensitive data
+config.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Icon cache files
+IconCache.db
+
+# Python package files
+*.egg-info/
+*.egg

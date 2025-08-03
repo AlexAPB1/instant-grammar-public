@@ -1,0 +1,15 @@
+[API]
+openai_api_key = YOUR_OPENAI_API_KEY_HERE
+model = gpt-4o
+
+[HOTKEYS]
+trigger_key = ctrl+shift+r
+
+[PROMPTS]
+default_prompt = Please re-write the following text to fix any typos or grammatical errors. Do not change anything else including the structure or flow of the text. Do not add any em dashes or '-' anywhere.:
+
+[SETTINGS]
+auto_replace = true
+show_notifications = true
+debug_mode = false
+play_sound = true
